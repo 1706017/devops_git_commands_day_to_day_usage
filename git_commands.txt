@@ -1,0 +1,20 @@
+1)git init : this command basically initialize a folder in local to a git repository so that ability to keep track of files is enabled
+
+2)git status : this command basically helps to know if there is any file that needs to be tracked by git or any file that is enabled for tracking but changes are not 
+               yet commited 
+
+3)git add filename : to add the filename enabled for tracking by git so that we can commit on it to keep its version 
+
+4)git commit -m "any commit message" : this command basically creates a new version for your file using this commit only git can able to do versioning of files 
+
+5)git push : this command allows to push the changes for merge to remote repo 
+
+6)git log branchname : this command basically helps to see the different commit on the particular branch that we are using in this command 
+
+7)git branch -b new_branch_name : this command basically creates a new branch that we pass with this command 
+
+8)git checkout branch_name : this command basically help to checkout/switch to the branch that we mentioned in the comment 
+
+9)git fetch --all : Download updates from all remote repositories into your local repo — without changing your working code.
+
+10)git merge branchname : to merge the feature branch changes into mostly your main branch changes 
